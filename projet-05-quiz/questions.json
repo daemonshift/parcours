@@ -1,0 +1,72 @@
+[
+  {
+    "question": "Quelle est la capitale de la France ?",
+    "choix": ["Lyon", "Marseille", "Paris", "Bordeaux"],
+    "reponse": "C",
+    "difficulte": "facile",
+    "points": 10
+  },
+  {
+    "question": "Combien de côtés a un hexagone ?",
+    "choix": ["5", "6", "7", "8"],
+    "reponse": "B",
+    "difficulte": "facile",
+    "points": 10
+  },
+  {
+    "question": "Quel langage de programmation a été créé par Guido van Rossum ?",
+    "choix": ["Java", "Ruby", "Python", "C++"],
+    "reponse": "C",
+    "difficulte": "moyen",
+    "points": 20
+  },
+  {
+    "question": "Quelle est la formule chimique de l'eau ?",
+    "choix": ["CO2", "H2O", "O2", "NaCl"],
+    "reponse": "B",
+    "difficulte": "facile",
+    "points": 10
+  },
+  {
+    "question": "En quelle année a eu lieu la Révolution française ?",
+    "choix": ["1776", "1789", "1804", "1815"],
+    "reponse": "B",
+    "difficulte": "moyen",
+    "points": 20
+  },
+  {
+    "question": "Quel est le plus grand océan du monde ?",
+    "choix": ["Atlantique", "Indien", "Arctique", "Pacifique"],
+    "reponse": "D",
+    "difficulte": "facile",
+    "points": 10
+  },
+  {
+    "question": "Combien y a-t-il de bits dans un octet ?",
+    "choix": ["4", "8", "16", "32"],
+    "reponse": "B",
+    "difficulte": "moyen",
+    "points": 20
+  },
+  {
+    "question": "Qui a peint la Joconde ?",
+    "choix": ["Michel-Ange", "Raphaël", "Léonard de Vinci", "Botticelli"],
+    "reponse": "C",
+    "difficulte": "facile",
+    "points": 10
+  },
+  {
+    "question": "Quelle planète est la plus proche du Soleil ?",
+    "choix": ["Vénus", "Terre", "Mars", "Mercure"],
+    "reponse": "D",
+    "difficulte": "moyen",
+    "points": 20
+  },
+  {
+    "question": "En Python, quelle fonction permet d'afficher du texte dans le terminal ?",
+    "choix": ["display()", "echo()", "print()", "show()"],
+    "reponse": "C",
+    "difficulte": "facile",
+    "points": 10
+  }
+]
